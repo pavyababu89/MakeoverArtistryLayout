@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Details Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f3dceb;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    display: flex;
+    gap: 30px;
+}
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:12px 40px;
+    background:#572a55;
+    color:#fff;
+}
+.nav-links a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#fff;
+    font-size:14px;
+}
+.search input{
+    padding:6px 10px;
+    border-radius:4px;
+    border:none;
+}
+.user-icon{
+    filter: brightness(0) invert(1);
+    font-size:20px;
+    margin-left:12px;
+    cursor:pointer;
+}  
+.left-box {
+    background: white;
+    width: 70%;
+    padding: 30px;
+    border-radius: 8px;
+}.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    display: flex;
+    gap: 30px;
+}
+
+.left-box h2 {
+    margin-top: 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.label {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 5px;
+    border: 1px solid #bbb;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+.phone-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.country-code {
+    width: 80px;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.phone-input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+.full-box {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    gap: 30px;
+}
+.left-box, .right-box {
+    background: transparent; /* remove white background */
+    padding: 0;
+}
+/* ---------- RIGHT SIDEBAR ---------- */
+.right-box {
+    width: 30%;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    height: fit-content;
+}
+
+.right-box h3 {
+    margin-top: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.summary-item {
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.book-btn {
+    width: 100%;
+    padding: 12px;
+    background: #5c7bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+}
+.footer{
+    background:#583150;
+    padding:30px;
+    margin-top:40px;
+    font-size:13px;
+}
+.footer-sections{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:40px;
+    max-width:1100px;
+    margin:auto;
+}
+.footer h4{
+    margin-bottom:10px;
+    color:white;
+}
+.footer a{
+    display:block;
+    margin:6px 0;
+    text-decoration:none;
+    color:white;
+}
+.footer-bottom{
+    text-align:center;
+    font-size:12px;
+    margin-top:20px;
+    color:white;
+}    
+    </style>
+</head>
+<body>
+    <div class="navbar">
+    <div class="logo"><img src="bueaty_lg2-removebg-preview.png" width="80"></div>
+    <div class="nav-links">
+        <a href="Homepage.html">Home</a>
+        <a href="ServicesPage.html">Services</a>
+        <a href="Imagegallery.html">Portfolio</a>
+        <a href="AboutUs.html">About</a>
+        <a href="ContactUs.html">Contact</a>
+    </div>
+    <div class="search">
+        <input type="text" placeholder="Search">
+    </div>
+
+    <a href="SignUpForm.html">
+    <span class="user-icon">👤</span></a>
+</div>
+
+<div class="full-box">
+
+    <!-- LEFT FORM -->
+    <div class="left-box">
+
+        <h2>Client Details</h2>
+
+        <p><strong>Tell Us A Bit About Yourself</strong></p>
+        <p>Already Have An Account? <a href="#">Log In </a> Faster Booking.</p>
+
+        <label class="label">Name *</label>
+        <input type="text">
+
+        <label class="label">Email *</label>
+        <input type="email">
+
+        <label class="label">Phone Number *</label>
+
+            <div class="phone-row">
+            <select class="country-code">
+                 <option value="+91">+91</option>
+        </select>
+
+    <input type="text" class="phone-input" placeholder="Phone Number">
+</div>
+
+        <label class="label">Street *</label>
+        <input type="text">
+
+        <label class="label">Apt. / Floor No.</label>
+        <input type="text">
+
+        <label class="label">City *</label>
+        <input type="text">
+
+        <label class="label">State</label>
+        <input type="text">
+
+        <label class="label">Add Your Message</label>
+        <textarea rows="4"></textarea>
+
+    </div>
+
+    <!-- RIGHT BOOKING SUMMARY -->
+    <div class="right-box">
+        <h3>Booking Details</h3>
+
+        <div class="summary-item"><strong>Bridal Makeup Luxury Package</strong><br>Rs 25000 Negotiable</div>
+
+        <div class="summary-item">
+            <strong>12 May 2025 At 2:30 AM</strong>
+        </div>
+
+        <div class="summary-item">
+            <strong>Client's Place</strong><br>Admin<br>8 Hr
+        </div>
+
+        <div class="summary-item">
+            <strong>Payment Details</strong><br>Rs 25000 Negotiable
+        </div>
+
+        <p style="font-size: 12px;">
+            By Completing Your Booking, You Agree To Receive Related SMS Notifications.
+        </p>
+
+        <button class="book-btn">Book Now</button>
+    </div>
+
+</div>
+
+<div class="footer">
+    <div class="footer-sections">
+        <div>
+            <h4>Quick Links</h4>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Contact</a>
+        </div>
+        <div>
+            <h4>Services</h4>
+            <a href="#">Mission</a>
+            <a href="#">Integrations</a>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Industries</a>
+        </div>
+        <div>
+            <h4>Other Links</h4>
+            <a href="#">Blog</a>
+            <a href="#">Testimonials</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cancellation and Refund</a>
+            <a href="#">Terms of Service</a>
+        </div>
+        <div>
+            <h4>Contact</h4>
+            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z"/></svg>8-2-686/DR/9,Banjara Hills,Hyderabad,Telangana 500034</a>
+            <a href="#">📞 +91-869-011-0011</a>
+            <a href="#">✉️ bookingmyma@gmail.com</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        © 2025 Makeover Booking Service. All Rights Reserved.
+    </div>
+</div>
+
+</body>
+</html>

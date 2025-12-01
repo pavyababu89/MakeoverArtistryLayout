@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f3dceb;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:12px 40px;
+    background:#572a55;
+    color:#fff;
+}
+.nav-links a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#fff;
+    font-size:14px;
+}
+.search input{
+    padding:6px 10px;
+    border-radius:4px;
+    border:none;
+}
+.user-icon{
+    filter: brightness(0) invert(1);
+    font-size:20px;
+    margin-left:12px;
+    cursor:pointer;
+}
+
+/* SERVICES GRID */
+.container{
+    padding:40px 20px;
+    text-align:center;
+}
+.services{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:25px;
+    max-width:1200px;
+    margin:auto;
+}
+.card{
+    background:#fff;
+    border-radius:8px;
+    padding-bottom:20px;
+    box-shadow: 0 4px 10px #000;
+    height:400px;
+    
+}
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:8px 8px 0 0;
+}
+.card h3{
+    font-size:17px;
+    margin:12px;
+}
+.card p{
+    font-size:15px;
+    color:#333;
+    padding:0 12px;
+    height:65px;
+}
+ .book-btn{
+    margin-top:auto;
+    padding:10px 20px;
+    border:none;
+    background:#8b2b82;
+    color:#fff;
+    border-radius:4px;
+    cursor:pointer;
+    text-decoration: none;
+} 
+/* FOOTER */
+.footer{
+    background:#583150;
+    padding:30px;
+    margin-top:40px;
+    font-size:13px;
+}
+.footer-sections{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:40px;
+    max-width:1100px;
+    margin:auto;
+    
+}
+.footer h4{
+    margin-bottom:10px;
+    color:white;
+}
+.footer a{
+    display:block;
+    margin:6px 0;
+    text-decoration:none;
+    color:white;
+}
+.footer-bottom{
+    text-align:center;
+    font-size:12px;
+    margin-top:20px;
+    color:white;
+}
+@media (max-width: 900px){
+    .services{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Mobile — 1 card per row */
+@media (max-width: 600px){
+    .services{
+        grid-template-columns: 1fr;
+    }
+
+    .navbar{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .nav-links a{
+        margin: 0 8px;
+    }
+
+    .search input{
+        width:150px;
+    }
+}
+</style>
+</head>
+<body>
+    <div class="navbar">
+    <div class="logo"><img src="bueaty_lg2-removebg-preview.png" width="80"></div>
+    <div class="nav-links">
+        <a href="Homepage.html">Home</a>
+        <a href="ServicesPage.html">Services</a>
+        <a href="Imagegallery.html">Portfolio</a>
+        <a href="AboutUs.html">About</a>
+        <a href="ContactUs.html">Contact</a>
+    </div>
+    <div class="search">
+        <input type="text" placeholder="Search">
+    </div>
+
+    <a href="SignUpForm.html">
+    <span class="user-icon">👤</span></a>
+</div>
+
+<!-- SERVICES -->
+<div class="container">
+    <h2>SERVICES</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <img src="bride new.jpg">
+            <h3>Bridal Makeup</h3>
+            <p>An Exceptional bridal Makeup,Hairdressing,Outfit and Jewellery Makes You Lokk Dazzling
+            On Life's Unforgettable Day At The Wedding
+             for a stunning wedding look.</p>
+           <a href="https://example.com">
+            <a href="BridalPackage.html" class="book-btn">Book Now</a>
+         </a>
+        </div>
+
+        <div class="card">
+            <img src="party n.jpg">
+            <h3>Party Makeup</h3>
+            <p>Parties Play a Significant Role In Every Women Life.Females Are Over The Moon and Pen Down Plans
+            To Get Ready ideally</p>
+        <a href="https://example.com">
+        <a href="BridalPackage.html" class="book-btn">Book Now</a>
+        </div>
+
+        <div class="card">
+            <img src="saree drap.jpg">
+            <h3>Saree Draping</h3>
+            <p>The Ethnic And The Most PrevalentTraditional Wear For Any Indian Women Is The Saree.
+            Every Indian Women Love To Drape A Saree. </p>
+        <a href="https://example.com">
+            <a href="BridalPackage.html" class="book-btn">Book Now</a>
+         </a>
+        </div>
+
+        <div class="card">
+            <img src="hair brid.jpg">
+            <h3>Hairstyling</h3>
+            <p>Holding hands With Professional Hairstylist Is Essential,Whether It's A Wedding,Party,
+            Or Updating Looks.A Hairstylist Helps You.</p>
+        <a href="https://example.com">
+            <a href="BridalPackage.html" class="book-btn">Book Now</a>
+         </a>
+        </div>
+
+        <div class="card">
+            <img src="bridel3.jpeg">
+            <h3>Bridal Makeup Family Package</h3>
+            <p>A Wedding Is An Extraordinary Occasion And The Most Awaited Day For Any Individual
+            In Life.Weddings Indeed Trigger. </p>
+        <a href="https://example.com">
+            <a href="BridalPackage.html" class="book-btn">Book Now</a>
+         </a>
+        </div>
+
+        <div class="card">
+            <img src="party n2.jpg">
+            <h3>Party Makeup Bulk Package</h3>
+            <p>Makeup Adds Beauty To life And Is An Indispensible Part Of Women's Life.
+            Women Have Been More Conscious About.</p>
+        <a href="https://example.com">
+            <a href="BridalPackage.html" class="book-btn">Book Now</a>
+         </a>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <div class="footer-sections">
+        <div>
+            <h4>Quick Links</h4>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Contact</a>
+        </div>
+        <div>
+            <h4>Services</h4>
+            <a href="#">Mission</a>
+            <a href="#">Integrations</a>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Industries</a>
+        </div>
+        <div>
+            <h4>Other Links</h4>
+            <a href="#">Blog</a>
+            <a href="#">Testimonials</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cancellation and Refund</a>
+            <a href="#">Terms of Service</a>
+        </div>
+        <div>
+            <h4>Contact</h4>
+            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z"/></svg>8-2-686/DR/9,Banjara Hills,Hyderabad,Telangana 500034</a>
+            <a href="#">📞 +91-869-011-0011</a>
+            <a href="#">✉️ bookingmyma@gmail.com</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        © 2025 Makeover Booking Service. All Rights Reserved.
+    </div>
+</div>
+</body>
+</html>

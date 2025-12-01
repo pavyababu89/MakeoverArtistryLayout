@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f3dceb;
+}
+.navbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:12px 40px;
+    background:#572a55;
+    color:#fff;
+}
+.nav-links a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#fff;
+    font-size:16px;
+}
+.search input{
+    padding:6px 10px;
+    border-radius:4px;
+    border:none;
+}
+.user-icon{
+    filter: brightness(0) invert(1);
+    font-size:20px;
+    margin-left:12px;
+    cursor:pointer;
+}
+.contact-box{
+    display:flex;
+    justify-content:space-between;
+    padding:25px;
+    margin:0 20px;
+    border-radius:10px;
+    background:#E877CF;
+}
+.contact-heading{
+    text-align: center;
+}
+
+.contact-box .col h4{
+    margin-bottom:10px;
+}
+
+.col{
+    width:30%;
+}
+
+.col i{
+    margin-right:6px;
+}
+
+.social i{
+    margin-right:12px;
+    margin-top:8px;
+}
+
+/* REACH US */
+
+.reach-heading{
+    text-align:center;
+    margin:30px 0;
+}
+
+.reach-box{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+}
+
+form{
+    width:45%;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.row{
+    display:flex;
+    gap:10px;
+}
+
+.row input{
+    flex:1;
+}
+
+input, textarea{
+    padding:10px;
+    border:none;
+    border-bottom:2px solid #333;
+    background:none;
+}
+
+button{
+    width:100px;
+    padding:8px;
+    border:none;
+    background:#8592f0;
+    color:#fff;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+.map{
+    width:45%;
+    border-radius:8px;
+}
+
+.footer{
+    background:#583150;
+    padding:30px;
+    margin-top:40px;
+    font-size:13px;
+}
+.footer-sections{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:40px;
+    max-width:1100px;
+    margin:auto;
+    
+}
+.footer h4{
+    margin-bottom:10px;
+    color:white;
+}
+.footer a{
+    display:block;
+    margin:6px 0;
+    text-decoration:none;
+    color:white;
+}
+.footer-bottom{
+    text-align:center;
+    font-size:12px;
+    margin-top:20px;
+    color:white;
+}
+    </style>
+</head>
+<body>
+    <div class="navbar">
+    <div class="logo"><img src="bueaty_lg2-removebg-preview.png" width="80"></div>
+    <div class="nav-links">
+        <a href="Homepage.html">Home</a>
+        <a href="ServicesPage.html">Services</a>
+        <a href="Imagegallery.html">Portfolio</a>
+        <a href="AboutUs.html">About</a>
+        <a href="ContactUs.html">Contact</a>
+    </div>
+    <div class="search">
+        <input type="text" placeholder="Search">
+    </div>
+
+    <a href="SignUpForm.html">
+    <span class="user-icon">👤</span></a>
+    </div>
+    
+<!-- Contact -->
+<h3 class="contact-heading">CONTACT</h3>
+
+<div class="contact-box">
+
+    <div class="col">
+        <h4>Address</h4>
+        <p><i class="fa fa-map-marker"></i> 8-2-686/DR/9, Banjara Hills,<br>Hyderabad, Telangana 500034</p>
+    </div>
+
+    <div class="col">
+        <h4>Contact</h4>
+        <p><i class="fa fa-phone"></i> 076740 83778</p>
+        <p><i class="fa fa-envelope"></i> Bookingmyna@gmail.com</p>
+        <div class="social">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-instagram"></i>
+        </div>
+    </div>
+
+    <div class="col">
+        <h4>Business Hours</h4>
+        <p><i class="fa fa-clock"></i> Mon- Fri &nbsp; 9:00am - 5:00pm</p>
+        <p><i class="fa fa-clock"></i> Saturday &nbsp; 8:00am -4:00pm</p>
+        <p><i class="fa fa-clock"></i> Sunday &nbsp; Closed</p>
+    </div>
+
+</div>
+
+<h3 class="reach-heading">Reach Us</h3>
+
+<div class="reach-box">
+
+    <form>
+        <div class="row">
+            <input type="text" placeholder="First Name">
+            <input type="text" placeholder="Last Name">
+        </div>
+        <input type="email" placeholder="Email*">
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+
+    <img src="Map.png" class="map">
+</div>
+
+<div class="footer">
+    <div class="footer-sections">
+        <div>
+            <h4>Quick Links</h4>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Contact</a>
+        </div>
+        <div>
+            <h4>Services</h4>
+            <a href="#">Mission</a>
+            <a href="#">Integrations</a>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Industries</a>
+        </div>
+        <div>
+            <h4>Other Links</h4>
+            <a href="#">Blog</a>
+            <a href="#">Testimonials</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cancellation and Refund</a>
+            <a href="#">Terms of Service</a>
+        </div>
+        <div>
+            <h4>Contact</h4>
+            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z"/></svg>8-2-686/DR/9,Banjara Hills,Hyderabad,Telangana 500034</a>
+            <a href="#">📞 +91-869-011-0011</a>
+            <a href="#">✉️ bookingmyma@gmail.com</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        © 2025 Makeover Booking Service. All Rights Reserved.
+    </div>
+</div>
+</body>
+</html>
